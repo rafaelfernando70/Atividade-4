@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca CEP - Consulta de Endereço</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Busca CEP</h1>
+        <p class="subtitle">Consulte endereços facilmente através do CEP</p>
+        
+        <div class="input-group">
+            <label for="cep">📮 Digite o CEP</label>
+            <input 
+                type="text" 
+                id="cep" 
+                placeholder="Ex: 01001000" 
+                maxlength="9"
+                autocomplete="off"
+            >
+            <div class="cep-mask">Formato: 00000-000</div>
+        </div>
+
+        <button class="search-btn" id="searchBtn">
+            🔎 Buscar Endereço
+        </button>
+
+        <div id="resultArea">
+            <div class="initial-message">
+                👆 Digite um CEP e clique em buscar
+            </div>
+        </div>
+
+        <div class="footer">
+            Dados fornecidos por ViaCEP
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
